@@ -1,0 +1,134 @@
+﻿
+if 5 > 2:
+    print("Five is greater than two!")
+# 📝 در پایتون فاصله (تورفتگی) نشان‌دهنده‌ی محدوده‌ی بلوک کد است.
+if 5 > 2:
+    print("Five is greater than two!")
+
+if 5 > 2:
+  print("Five is greater than two!")
+# 📝 تعداد فاصله‌ها در یک بلوک باید برابر باشد، وگرنه خطای نحوی می‌دهد.
+x = 5
+y = "Hello, World!"
+print(x)
+print(y)
+# 📝 متغیر بدون نیاز به تعریف نوع داده ایجاد می‌شود.
+# This is a comment
+print("Hello, World!")
+# 📝 علامت # برای نوشتن توضیح در کنار کد استفاده می‌شود.
+# This is a comment
+# written in
+# more than one line
+print("Hello, World!")
+
+#print("Hello, World!")
+print("Cheers, Mate!")
+# 📝 می‌توان چند خط کامنت نوشت یا با گذاشتن # اجرای یک خط کد را غیرفعال کرد.
+
+"""
+This is a comment
+written in
+more than just one line
+"""
+print("Hello, World!")
+# 📝 از سه‌تایی علامت نقل‌قول برای توضیحات چندخطی می‌توان استفاده کرد.
+x = 4
+x = "Sally"
+print(x)
+# 📝 نوع متغیر در زمان اجرا می‌تواند تغییر کند.
+x = str(3)
+y = int(3)
+z = float(3)
+
+print(x)
+print(y)
+print(z)
+# 📝 تبدیل نوع داده‌ها به‌صورت صریح با استفاده از توابع str، int و float.
+x = 5
+y = "John"
+print(type(x))
+print(type(y))
+# 📝 تابع type نوع داده متغیر را مشخص می‌کند.
+x = "John"
+x = 'John'
+# 📝 تعریف رشته با " یا ' هر دو مجاز است.
+a = 4
+A = "Sally"
+print(a)
+print(A)
+# 📝 متغیرهای a و A دو متغیر متفاوت هستند چون پایتون case sensitive است.
+myVariableName = "John"     # Camel Case
+MyVariableName = "John"     # Pascal Case
+my_variable_name = "John"   # Snake Case
+# 📝 سه روش متداول برای نوشتن نام متغیرهای چندکلمه‌ای.
+x, y, z = "Orange", "Banana", "Cherry"
+print(x)
+print(y)
+print(z)
+# 📝 در یک خط می‌توان چند متغیر را با چند مقدار مقداردهی کرد.
+x = y = z = "Orange"
+print(x)
+print(y)
+print(z)
+# 📝 مقدار یکسان برای چند متغیر به‌صورت هم‌زمان.
+fruits = ["apple", "banana", "cherry"]
+x, y, z = fruits
+print(x)
+print(y)
+print(z)
+# 📝 مقادیر لیست به ترتیب در متغیرها قرار می‌گیرند.
+x = "Python"
+y = "is"
+z = "awesome"
+print(x, y, z)
+
+print(x + y + z)
+# 📝 با کاما بین متغیرها فاصله می‌گذارد؛ با + رشته‌ها را به هم می‌چسباند.
+x = 5
+y = 10
+print(x + y)
+
+x = 5
+y = "John"
+print(x, y)
+# 📝 عملگر + برای اعداد جمع و برای رشته‌ها الحاق است؛ ترکیبشان خطا می‌دهد.
+x = "awesome"
+
+def myfunc():
+    print("Python is " + x)
+
+myfunc()
+# 📝 متغیرهای بیرون تابع در همه‌ی بخش‌ها در دسترس هستند (global variable).
+x = "awesome"
+
+def myfunc():
+    x = "fantastic"
+    print("Python is " + x)
+
+myfunc()
+
+print("Python is " + x)
+# 📝 متغیر تعریف‌شده در تابع فقط در همان تابع معتبر است (local variable).
+x = "awesome"
+
+def myfunc():
+    global x
+    x = "fantastic"
+
+myfunc()
+
+print("Python is " + x)
+# 📝 با کلمه‌ی global می‌توان از داخل تابع متغیر سراسری را تغییر داد.
+# تمرین ۱: تعریف صحیح متغیر
+my_var = 10
+
+# تمرین ۲: بررسی خروجی
+print('Hello', 'World')
+# 📝 خروجی: Hello World
+
+x = 'awesome'
+def myfunc():
+    x = 'fantastic'
+myfunc()
+print('Python is ' + x)
+# 📝 چون x داخل تابع محلی است، خروجی: Python is awesome

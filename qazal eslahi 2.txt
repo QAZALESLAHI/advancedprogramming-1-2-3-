@@ -1,0 +1,72 @@
+txt = "Hello \bWorld!"  # حذف یک کاراکتر (بک‌اسپیس)
+print(txt)
+print(10 > 9)  # True
+print(10 == 9)  # False
+print(10 < 9)  # False
+
+a = 200
+b = 33
+if b > a:
+    print("b is greater than a")  # شرط نادرست
+else:
+    print("b is not greater than a")  # شرط نادرست، چاپ این خط
+
+x = 200
+print(isinstance(x, int))  # بررسی نوع داده
+x = 5
+y = 3
+print(x + y)  # جمع
+
+x = 12
+y = 3
+print(x / y)  # تقسیم
+
+x = 15
+y = 2
+print(x // y)  # تقسیم صحیح
+
+x = 2
+y = 5
+print(x ** y)  # توان
+
+x = 5
+y = 3
+print(x - y)  # تفریق
+
+x = 5
+y = 3
+print(x * y)  # ضرب
+x = 5  # مقدار اولیه
+print(x)
+
+x = 5
+x += 3  # جمع و انتساب
+print(x)
+x = 5
+y = 3
+print(x == y)  # برابر
+print(x != y)  # نابرابر
+print(x >= y)  # بزرگتر یا مساوی
+x = 5
+print(x > 3 and x < 10)  # و (AND)
+print(x > 3 or x < 4)  # یا (OR)
+print(not(x > 3 and x < 10))  # نقیض (NOT)
+x = ["apple", "banana"]
+y = ["apple", "banana"]
+z = x
+
+print(x is z)  # اشاره به یک شیء مشترک
+print(x is y)  # شیء متفاوت ولی محتوا یکسان
+print(x == y)  # مقایسه محتوا
+
+print(x is not z)  # برعکس حالت بالا
+print(x is not y)
+print(x != y)
+x = ["apple", "banana"]
+print("banana" in x)  # بررسی وجود مقدار
+
+x = ["apple", "banana"]
+print("pineapple" not in x)  # بررسی عدم وجود مقدار
+print(6 & 3)  # AND بیتی
+print(6 | 3)  # OR بیتی
+print((6 + 3) - (6 + 3))  # پرانتز اولویت دارد => نتیجه صفر
